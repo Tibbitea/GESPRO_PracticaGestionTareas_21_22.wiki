@@ -1,3 +1,3 @@
-* # Sacar foto.
-* # Cambiar idioma.
-* # Traducir imagen.
+* ## Sacar foto.
+* ## Cambiar idioma.
+* ## Traducir imagen.
