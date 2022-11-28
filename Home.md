@@ -11,4 +11,4 @@
 Miembros:
 * Beatrice Izabel Toth
 * Lorena Bueno Porras
-* Jorge Martinez Martin
+* Jorge Martínez Martín
