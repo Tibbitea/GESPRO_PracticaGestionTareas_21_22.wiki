@@ -1,1 +1,2 @@
-# Bienvenidos a la wiki de TRADUCTORADA
+# Home
+Bienvenidos a la wiki de TRADUCTORADA
