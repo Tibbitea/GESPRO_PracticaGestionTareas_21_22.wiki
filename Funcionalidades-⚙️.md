@@ -1,7 +1,7 @@
 [[https://github.com/Tibbitea/GESPRO_PracticaGestionTareas_21_22/blob/main/Logo/Logo.jpg]]
 
 ***
-* ## Sacar foto
+* ## Sacar foto 📷
 Para sacar una foto tendremos que dar permiso a la aplicación para poder hacer uso de la cámara. Una vez otorgados los permisos tendremos acceso a la función de foto.
 * ## Traducir imagen
 Una vez realizada la imagen tendremos la opción de traducir el texto que detecta al idioma predeterminado. Una vez traducido podremos copiar y pegar el texto.
