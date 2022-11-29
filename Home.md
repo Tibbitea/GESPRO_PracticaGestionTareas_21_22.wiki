@@ -12,3 +12,6 @@ Miembros:
 * Beatrice Izabel Toth
 * Lorena Bueno Porras
 * Jorge Martínez Martín
+
+## Índice
+* [Manual de usuario](https://github.com/Tibbitea/GESPRO_PracticaGestionTareas_21_22/wiki/Manual-de-usuario-📕)
