@@ -1,7 +1,7 @@
 [[https://github.com/Tibbitea/GESPRO_PracticaGestionTareas_21_22/blob/main/Logo/Logo.jpg]]
 
 ***
-# ¿Cómo se usa Traductorada?
+
 
 * ## ¿Dónde descargarla?
 La aplicación esta disponible en nuestro repositorio de github, de donde se podrá descargar para su utilización.
