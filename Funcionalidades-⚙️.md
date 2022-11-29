@@ -8,6 +8,7 @@ Una vez realizada la imagen tendremos la opción de traducir el texto que detect
 * ## Cambiar idioma
 Cuando saquemos la foto al texto a traducir nos aparecerá la opción de cambiar de idioma en una pestaña lo cual nos permite traducir el texto desde el idioma que detecte la aplicación al idioma que seleccionemos.
 * ## Pasar el texto traducido a diferentes tipos de documentos
-Una vez traducida la imagen nos aparecerá la opción de exportar el texto a otros documentos, esto nos permite compartir el texto de la imagen traducida 
-
+Una vez traducida la imagen nos aparecerá la opción de exportar el texto a otros documentos (Word,PDF,txt,png), esto nos permite compartir el texto de la imagen traducida 
+de una manera más cómoda.
 * ## Modificar texto de la imagen
+Al terminar la traducción se nos dará la opción de modificar el texto traducido. 
