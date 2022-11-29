@@ -14,4 +14,6 @@ Miembros:
 * Jorge Martínez Martín
 
 ## Índice
+* [Funcionalidades](https://github.com/Tibbitea/GESPRO_PracticaGestionTareas_21_22/wiki/Funcionalidades-⚙%EF%B8%8F)
 * [Manual de usuario](https://github.com/Tibbitea/GESPRO_PracticaGestionTareas_21_22/wiki/Manual-de-usuario-📕)
+* [¿Quiénes somos?](https://github.com/Tibbitea/GESPRO_PracticaGestionTareas_21_22/wiki/¿Quiénes-somos%3F)
