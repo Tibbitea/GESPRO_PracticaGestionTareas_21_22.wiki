@@ -2,7 +2,6 @@
 
 * ## ¿Dónde descargarla?
 La aplicación esta disponible en nuestro repositorio de github, de donde se podrá descargar para su utilización.
-***
 
 * ## ¿Es necesario darla algún permiso?
 Será obligatorio para su utilización darle permiso de acceso a cámara, acceso a la galería, acceso a voz y teclado. En caso de no conceder los permisos, no se podrá utilizar la aplicación, ya que estos son muy necesarios para el correcto funcionamiento de la aplicación.
