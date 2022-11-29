@@ -18,8 +18,7 @@ Su funcionamiento es muy simple, consiste en sacar una foto a un texto, que pued
 
 2. Encuentre el texto que quiera traducir y pulse el botón inferior con forma circular.
 
-3. En caso de que al pasar la foto a texto se produzca un error, se da la opción de modificar dicho texto. En azul se muestran los errores léxicos y en rojo los errores gramáticales.
-[[https://github.com/Tibbitea/GESPRO_PracticaGestionTareas_21_22/blob/main/Logo/foto 2.png]]
+3. En caso de que al pasar la foto a texto se produzca un error, se da la opción de modificar dicho texto. En azul se muestran los errores léxicos y en rojo los errores gramaticales.
 
 
 4. Inmediatamente saldrá una pestaña emergente que le dejará escoger el idioma que usted desee traducir.
