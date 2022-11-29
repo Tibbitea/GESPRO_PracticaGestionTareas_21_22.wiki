@@ -2,5 +2,11 @@
 
 ***
 * ## Sacar foto
+Para sacar una foto tendremos que dar permiso a la aplicación para poder hacer uso de la cámara. Una vez otorgados los permisos tendremos acceso a la función de foto.
+* ### Traducir imagen
+Una vez realizada la imagen tendremos la opción de traducir el texto que detecta al idioma predeterminado. Una vez traducido podremos copiar y pegar el texto.
 * ## Cambiar idioma
-* ## Traducir imagen
+Cuando saquemos la foto al texto a traducir nos aparecerá la opción de cambiar de idioma en una pestaña lo cual nos permite traducir el texto desde el idioma que detecte la aplicación al idioma que seleccionemos.
+* ## Pasar el texto traducido a diferentes tipos de documentos
+
+* ## Modificar texto de la imagen
