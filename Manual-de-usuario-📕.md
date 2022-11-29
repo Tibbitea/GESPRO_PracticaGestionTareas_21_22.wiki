@@ -15,7 +15,7 @@ Su funcionamiento es muy simple, consiste en sacar una foto a un texto, que pued
 * ### ¿Cómo es?
 1. En la esquina superior derecha se encontrará un icono de una cámara que abrirá la aplicación Cámara de Fotos de su dispositivo móvil.
 2. Encuentre el texto que quiera traducir y pulse el botón inferior con forma circular.
-3. En caso de que al pasar la foto a texto se produzca un error, se da la opción de modificar dicho texto.
+3. En caso de que al pasar la foto a texto se produzca un error, se da la opción de modificar dicho texto. En azul se muestran los errores léxicos y en rojo los errores gramáticales.
 4. Inmediatamente saldrá una pestaña emergente que le dejará escoger el idioma que usted desee traducir.
 5. Una vez esperado el tiempo necesario para realizar la traducción por parte de la aplicación se le mostrara la misma imagen pero con el texto traducido
 al idioma que usted a escogido.
