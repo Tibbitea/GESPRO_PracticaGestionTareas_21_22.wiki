@@ -3,7 +3,7 @@
 ***
 Una de las principales herramientas con las que hemos trabajado ha sido Miro ya que nos ha ayudado a sentar las bases de las funcionalidades importantes de la aplicación, por lo que consideramos importante la divulgación de este programa y a su vez comentaremos como ha sido implementado en nuestro proyecto donde: 
 * ## Modelo
-[[https://github.com/Tibbitea/GESPRO_PracticaGestionTareas_21_22/blob/main/Frame%200%20Estructura.png]]
+[[https://github.com/Tibbitea/GESPRO_PracticaGestionTareas_21_22/blob/main/Frames/Frame%200%20Estructura.png]]
 ***
 * ## Sacar foto 📷
 Para sacar una foto tendremos que dar permiso a la aplicación para poder hacer uso de la cámara. Una vez otorgados los permisos tendremos acceso a la función de foto.
