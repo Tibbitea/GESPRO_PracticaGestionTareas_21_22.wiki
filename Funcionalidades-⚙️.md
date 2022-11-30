@@ -5,7 +5,7 @@ Una de las principales herramientas con las que hemos trabajado ha sido Miro ya 
 * ## Modelo
 [[https://github.com/Tibbitea/GESPRO_PracticaGestionTareas_21_22/blob/main/Frames/Frame%200%20Estructura.png]]
 ***
-* ## Sacar foto 📷
+* ## Sacar foto 
 Para sacar una foto tendremos que dar permiso a la aplicación para poder hacer uso de la cámara. Una vez otorgados los permisos tendremos acceso a la función de foto.
 [[https://github.com/Tibbitea/GESPRO_PracticaGestionTareas_21_22/blob/main/Frames/Frame%201%20Sacar%20Foto.png]]
 * ## Traducir imagen
